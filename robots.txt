@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update the URL below to your live GitHub Pages or custom domain
+Sitemap: https://rkmobileservice.in/sitemap.xml
