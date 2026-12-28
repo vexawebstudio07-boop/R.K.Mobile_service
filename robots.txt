@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
-# Update the URL below to your live GitHub Pages or custom domain
-Sitemap: https://rkmobileservice-ngl.vercel.app/sitemap.xml
+# Prevent indexing of serverless API endpoints
+Disallow: /api/
+
+# Replace https://YOUR-DEPLOYED-DOMAIN.com/ with your actual live Vercel or custom domain URL
+Sitemap: https://YOUR-DEPLOYED-DOMAIN.com/sitemap.xml
